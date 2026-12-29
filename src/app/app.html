@@ -1,0 +1,40 @@
+<div class="flex min-h-screen flex-col bg-white text-[#1E211E]">
+  <app-header />
+
+  <main class="flex-1">
+    <!-- A. Atención -->
+    <app-hero (previewProduct)="openProduct($event)" />
+
+    <!-- B. Interés -->
+    <app-product-catalog
+      [priceMode]="priceMode()"
+      [advisors]="advisors"
+      [selectedAdvisor]="selectedAdvisor()"
+      (priceModeChange)="setPriceMode($event)"
+      (advisorChange)="setAdvisor($event)"
+      (selectProduct)="openProduct($event)"
+    />
+
+    <!-- C. Deseo -->
+    <app-commercial-options
+      [selectedAdvisor]="selectedAdvisor()"
+      (chooseMode)="setPriceMode($event)"
+    />
+
+    <!-- D. Acción -->
+    <app-contact-cards />
+  </main>
+
+  <app-footer />
+
+  <app-product-details
+    [product]="selectedProduct()"
+    [priceMode]="priceMode()"
+    [advisors]="advisors"
+    [selectedAdvisor]="selectedAdvisor()"
+    (advisorChange)="setAdvisor($event)"
+    (closeModal)="closeProduct()"
+  />
+
+  <app-floating-whatsapp />
+</div>

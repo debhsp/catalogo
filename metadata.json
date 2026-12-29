@@ -1,0 +1,6 @@
+{
+  "name": "Equipo Vida S.R.L. — Catálogo Digital Oruro",
+  "description": "Catálogo digital de productos de bienestar y cuidado personal de Equipo Vida S.R.L. para la campaña comercial en Oruro, Bolivia, con pedidos directos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
